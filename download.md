@@ -1,4 +1,12 @@
 <h3 align = "center">Sgoly</h3>
+<div width="976", height="476">
+</div>
+
+
+
+
+
+
 <p align = "center"><a href="https://github.com/interfacekun">kun si<img src="https://llsw.github.io/sikun_logo.png" width="32", height="32"></a> && 
                  <a href="https://github.com/GreenLittle">GreenLittle<img src="https://llsw.github.io/lvyuc.png" width="32", height="32"></a> &&
                  <a href="https://github.com/GitHubNull">githubnull<img src="https://llsw.github.io/githubnull_logo.jpg" width="32", height="32"></a> &&
