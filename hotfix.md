@@ -18,3 +18,12 @@ skynet.start(function()
 	skynet.register(".test")
 end)
 ```
+* 引用模块testReload源码
+```Lua
+local my = {}
+local skynet = require "skynet"
+function my.test()
+	skynet.error("old modle")
+end
+return my
+```
