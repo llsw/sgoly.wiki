@@ -1,1 +1,1 @@
-Welcome to the sgoly wiki!
+# Welcome to the sgoly wiki!
