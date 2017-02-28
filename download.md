@@ -1,1 +1,1 @@
-<p style="text-align: center;">Sgoly</p>
+<h1 align = "center">这是居中标题</h1>
