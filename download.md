@@ -2,7 +2,7 @@
 <br>
 <br>
 <br>
-<p align = "center> <img src="https://raw.githubusercontent.com/llsw/sgoly/dev/doc/sk/img/apk.png"></img></p>
+<h align = "center> <img src="https://raw.githubusercontent.com/llsw/sgoly/dev/doc/sk/img/apk.png"></h>
 
 
 <p align = "center"><a href="https://github.com/interfacekun">kun si<img src="https://llsw.github.io/sikun_logo.png" width="32", height="32"></a> && 
