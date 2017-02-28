@@ -85,3 +85,5 @@ OK
 inject :0000000f ../lualib/hotfixPatch.lua       #打补丁
 call :0000000f "TEST"                        #测试更新是否成功
 ```
+* 注意
+打完补丁后记得根据补丁中的修改地方更新源码
