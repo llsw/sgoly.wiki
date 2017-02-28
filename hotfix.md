@@ -53,6 +53,6 @@ list                                         #输入list显示服务列表
 :0000000e	snlua debug_console 18007
 :0000000f	snlua test                   #test服务地址
 OK
-inject :0000000f ../lualib/hotfixPatch            #打补丁
+inject :0000000f ../lualib/hotfixPatch       #打补丁
 call :0000000f "TEST"                        #测试更新是否成功
 ```
