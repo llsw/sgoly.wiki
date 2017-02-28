@@ -1,1 +1,1 @@
-<h style="center"> Sgoly </h>
+<h1 style="text-align: center;"></h1>
