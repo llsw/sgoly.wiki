@@ -36,7 +36,7 @@ reload.test = function ()
 	skynet.error("reload success")
 end
 ```
-* 更新命令
+* 更新流程
 ```Bash
 interface$ rlwrap nc 127.0.0.1 18007         #连接sknyet调试控制台
 Welcome to skynet console                    #连接成功信息
