@@ -1,5 +1,5 @@
 ### 热更新方法
-#### 1 skynet服务源代码
+1 skynet服务源代码
 ```Lua
 local skynet = require "skynet"
 local CMD = {}
