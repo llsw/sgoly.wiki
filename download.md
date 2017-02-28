@@ -1,7 +1,7 @@
 <h3 align = "center">Sgoly</h3>
-<div width="976", height="476">
-</div>
-
+<br>
+<br>
+<br>
 
 
 
