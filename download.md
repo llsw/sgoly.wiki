@@ -1,5 +1,5 @@
 <h3 align = "center">Sgoly</h3>
-<br>
+<hr>
 <p align = "center"><a href="https://llsw.github.io/sgoly.apk"><img src="https://raw.githubusercontent.com/llsw/sgoly/dev/doc/sk/img/apk.png" width="128", height="128"></a>
 <br>
 <hr>
