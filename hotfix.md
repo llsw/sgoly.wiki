@@ -38,9 +38,9 @@ end
 ```
 * 更新命令
 ```Bash
-interface$ rlwrap nc 127.0.0.1 18007 #连接sknyet调试控制台
-Welcome to skynet console            #连接成功信息
-list                                 #输入list显示服务列表
+interface$ rlwrap nc 127.0.0.1 18007         #连接sknyet调试控制台
+Welcome to skynet console                    #连接成功信息
+list                                         #输入list显示服务列表
 :00000004	snlua cdummy
 :00000006	snlua datacenterd
 :00000007	snlua service_mgr
@@ -51,7 +51,8 @@ list                                 #输入list显示服务列表
 :0000000c	snlua protoloader
 :0000000d	snlua console
 :0000000e	snlua debug_console 18007
-:0000000f	snlua test
+:0000000f	snlua test                   #test服务地址
 OK
-
+inject :0000000f ../lualib/hotfixPatch       #打补丁
+call :0000000f "TEST"                        #测试更新是否成功
 ```
